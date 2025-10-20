@@ -1,0 +1,132 @@
+@page
+@{
+    ViewData["Title"] = "Chatbot Google AI";
+}
+
+<style>
+    .chat-container {
+        width: 500px;
+        margin: 50px auto;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        height: 600px;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+    }
+
+    #chat-body {
+        flex: 1;
+        padding: 15px;
+        overflow-y: auto;
+        background-color: #f8f8f8;
+    }
+
+    .chat-input {
+        display: flex;
+        border-top: 1px solid #ccc;
+        padding: 10px;
+        background-color: #fff;
+    }
+
+    input[type="text"] {
+        flex: 1;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        margin-right: 10px;
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        background-color: #4CAF50;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #45a049;
+    }
+
+    .user-message {
+        background-color: #DCF8C6;
+        padding: 8px 12px;
+        border-radius: 10px;
+        margin-bottom: 8px;
+        text-align: right;
+    }
+
+    .bot-message {
+        background-color: #E5E5EA;
+        padding: 8px 12px;
+        border-radius: 10px;
+        margin-bottom: 8px;
+        text-align: left;
+    }
+</style>
+
+<div class="chat-container">
+    <div id="chat-body"></div>
+    <div class="chat-input">
+        <input type="text" id="userMessage" placeholder="Nhập tin nhắn..." />
+        <button id="sendMessage">Gửi</button>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    const chatBody = document.getElementById('chat-body');
+    const userMessageInput = document.getElementById('userMessage');
+    const sendMessageButton = document.getElementById('sendMessage');
+
+    sendMessageButton.addEventListener('click', async () => {
+        const userMessage = userMessageInput.value.trim();
+        if (!userMessage) return;
+
+        // ✅ Hiển thị tin nhắn người dùng
+        const userMsg = document.createElement('div');
+        userMsg.className = 'user-message';
+        userMsg.textContent = userMessage;
+        chatBody.appendChild(userMsg);
+
+        try {
+            const res = await fetch('/api/Chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: userMessage })
+            });
+
+            // ✅ Kiểm tra lỗi HTTP
+            if (!res.ok) {
+                const errorText = await res.text();
+                console.error('Chi tiết lỗi:', errorText);
+                throw new Error(`❌ HTTP ${res.status} - ${res.statusText}\nChi tiết: ${errorText}`);
+            }
+
+            // ✅ Đọc dữ liệu JSON trả về
+            const data = await res.json();
+
+            const botMsg = document.createElement('div');
+            botMsg.className = 'bot-message';
+            botMsg.textContent = data.reply || '⚠️ API trả về không hợp lệ.';
+            chatBody.appendChild(botMsg);
+        } catch (error) {
+            // ✅ Hiển thị lỗi chi tiết ở frontend
+            const errMsg = document.createElement('div');
+            errMsg.className = 'bot-message';
+            errMsg.style.color = 'red';
+            errMsg.style.whiteSpace = 'pre-wrap'; // Giữ format xuống dòng
+            errMsg.textContent = `Lỗi khi gọi API:\n${error.message}`;
+            chatBody.appendChild(errMsg);
+
+            console.error('Chi tiet loi API:', error);
+        }
+
+        chatBody.scrollTop = chatBody.scrollHeight;
+        userMessageInput.value = '';
+    });
+</script>
+}

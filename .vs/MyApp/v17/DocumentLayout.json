@@ -1,0 +1,984 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyApp2\\MyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\myapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:myapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\books\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\books\\detail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\books\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\books\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\dtos\\bookdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:dtos\\bookdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\dtos\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:dtos\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\dtos\\createauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:dtos\\createauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\publishers\\create.csthml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\publishers\\create.csthml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\books\\favorites.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\books\\favorites.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\books\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\books\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\admin\\adminusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\admin\\adminusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\authors\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\authors\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\account\\forgotpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\account\\forgotpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\admin\\statistics.cshtm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\admin\\statistics.cshtm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\books\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\books\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\home.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\home.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\pages\\admin\\adminbooks.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:pages\\admin\\adminbooks.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\data\\books2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:data\\books2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\useraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\publisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\publisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\onlineusertracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\onlineusertracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\iuseraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\iuseraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\ipublisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\ipublisherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\ifavoriteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\ifavoriteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\ibookfeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\ibookfeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\favoriteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\favoriteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\service\\bookfeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:service\\bookfeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\useraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\useraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\publisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\publisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\iuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\iuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\ifavoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\ifavoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\ibookfeedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\ibookfeedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\favoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\favoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\bookfeedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\bookfeedbackrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\repositories\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:repositories\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\dtos\\bookfeedbackdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:dtos\\bookfeedbackdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\models\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:models\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\models\\bookfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:models\\bookfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|d:\\myapp2\\myapp\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D275F6F-AEAD-E531-D3D7-DD3DC3888BC7}|MyApp.csproj|solutionrelative:models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateAuthorDto.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\DTOs\\CreateAuthorDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateAuthorDto.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\DTOs\\CreateAuthorDto.cs",
+              "RelativeToolTip": "DTOs\\CreateAuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:19:12.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateBookDto.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\DTOs\\CreateBookDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateBookDto.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\DTOs\\CreateBookDto.cs",
+              "RelativeToolTip": "DTOs\\CreateBookDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:17:49.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyApp",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\MyApp.csproj",
+              "RelativeDocumentMoniker": "MyApp.csproj",
+              "ToolTip": "D:\\MyApp2\\MyApp\\MyApp.csproj",
+              "RelativeToolTip": "MyApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-16T07:12:42.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Detail.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Books\\Detail.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Books\\Detail.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Books\\Detail.cshtml.cs",
+              "RelativeToolTip": "Pages\\Books\\Detail.cshtml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAewC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:23:06.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Categories\\Create.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Categories\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:23:11.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.csthml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Publishers\\Create.csthml.cs",
+              "RelativeDocumentMoniker": "Pages\\Publishers\\Create.csthml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Publishers\\Create.csthml.cs",
+              "RelativeToolTip": "Pages\\Publishers\\Create.csthml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:23:15.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:23:19.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Books\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Books\\Edit.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Books\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Books\\Edit.cshtml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAWwDEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:26:10.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Favorites.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Books\\Favorites.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Books\\Favorites.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Books\\Favorites.cshtml.cs",
+              "RelativeToolTip": "Pages\\Books\\Favorites.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:23:01.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookDetailDto.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\DTOs\\BookDetailDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\BookDetailDto.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\DTOs\\BookDetailDto.cs",
+              "RelativeToolTip": "DTOs\\BookDetailDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:07.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Books\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Books\\Create.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Books\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Books\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:56.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminUsers.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Admin\\AdminUsers.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\AdminUsers.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Admin\\AdminUsers.cshtml.cs",
+              "RelativeToolTip": "Pages\\Admin\\AdminUsers.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:51.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Authors\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Authors\\Create.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Authors\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Authors\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:38.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResetPassword.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Account\\ResetPassword.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeToolTip": "Pages\\Account\\ResetPassword.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:33.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ForgotPassword.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Account\\ForgotPassword.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "RelativeToolTip": "Pages\\Account\\ForgotPassword.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:27.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Statistics.cshtm.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Admin\\Statistics.cshtm.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\Statistics.cshtm.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Admin\\Statistics.cshtm.cs",
+              "RelativeToolTip": "Pages\\Admin\\Statistics.cshtm.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAewAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:17.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Books\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Books\\Delete.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Books\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Books\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:22:10.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Home.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Home.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Home.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Home.cshtml.cs",
+              "RelativeToolTip": "Pages\\Home.cshtml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:21:57.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminBooks.cshtml.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Pages\\Admin\\AdminBooks.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\AdminBooks.cshtml.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Pages\\Admin\\AdminBooks.cshtml.cs",
+              "RelativeToolTip": "Pages\\Admin\\AdminBooks.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:21:47.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\BookService.cs",
+              "RelativeDocumentMoniker": "Service\\BookService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\BookService.cs",
+              "RelativeToolTip": "Service\\BookService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAMwBgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:46.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\AuthorService.cs",
+              "RelativeDocumentMoniker": "Service\\AuthorService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\AuthorService.cs",
+              "RelativeToolTip": "Service\\AuthorService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAMwBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:39.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "Service\\IAuthorService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\IAuthorService.cs",
+              "RelativeToolTip": "Service\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:57.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\IBookService.cs",
+              "RelativeDocumentMoniker": "Service\\IBookService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\IBookService.cs",
+              "RelativeToolTip": "Service\\IBookService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIAwwAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:05.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Books2Context.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Data\\Books2Context.cs",
+              "RelativeDocumentMoniker": "Data\\Books2Context.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Data\\Books2Context.cs",
+              "RelativeToolTip": "Data\\Books2Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:11.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wBsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:09:54.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UseraccountService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\UseraccountService.cs",
+              "RelativeDocumentMoniker": "Service\\UseraccountService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\UseraccountService.cs",
+              "RelativeToolTip": "Service\\UseraccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:27.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PublisherService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\PublisherService.cs",
+              "RelativeDocumentMoniker": "Service\\PublisherService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\PublisherService.cs",
+              "RelativeToolTip": "Service\\PublisherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:23.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OnlineUserTracker.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\OnlineUserTracker.cs",
+              "RelativeDocumentMoniker": "Service\\OnlineUserTracker.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\OnlineUserTracker.cs",
+              "RelativeToolTip": "Service\\OnlineUserTracker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:20.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IUseraccountService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\IUseraccountService.cs",
+              "RelativeDocumentMoniker": "Service\\IUseraccountService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\IUseraccountService.cs",
+              "RelativeToolTip": "Service\\IUseraccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:17.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IPublisherService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\IPublisherService.cs",
+              "RelativeDocumentMoniker": "Service\\IPublisherService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\IPublisherService.cs",
+              "RelativeToolTip": "Service\\IPublisherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:14.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IFavoriteService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\IFavoriteService.cs",
+              "RelativeDocumentMoniker": "Service\\IFavoriteService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\IFavoriteService.cs",
+              "RelativeToolTip": "Service\\IFavoriteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:11.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\ICategoryService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\ICategoryService.cs",
+              "RelativeToolTip": "Service\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:08.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IBookFeedbackService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\IBookFeedbackService.cs",
+              "RelativeDocumentMoniker": "Service\\IBookFeedbackService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\IBookFeedbackService.cs",
+              "RelativeToolTip": "Service\\IBookFeedbackService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:12:02.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FavoriteService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\FavoriteService.cs",
+              "RelativeDocumentMoniker": "Service\\FavoriteService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\FavoriteService.cs",
+              "RelativeToolTip": "Service\\FavoriteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:52.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\CategoryService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\CategoryService.cs",
+              "RelativeToolTip": "Service\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:49.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BookFeedbackService.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Service\\BookFeedbackService.cs",
+              "RelativeDocumentMoniker": "Service\\BookFeedbackService.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Service\\BookFeedbackService.cs",
+              "RelativeToolTip": "Service\\BookFeedbackService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:42.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UseraccountRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\UseraccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UseraccountRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\UseraccountRepository.cs",
+              "RelativeToolTip": "Repositories\\UseraccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:32.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PublisherRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\PublisherRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\PublisherRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\PublisherRepository.cs",
+              "RelativeToolTip": "Repositories\\PublisherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:29.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUseraccountRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\IUseraccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IUseraccountRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\IUseraccountRepository.cs",
+              "RelativeToolTip": "Repositories\\IUseraccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:26.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IPublisherRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\IPublisherRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IPublisherRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\IPublisherRepository.cs",
+              "RelativeToolTip": "Repositories\\IPublisherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:21.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IFavoriteRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\IFavoriteRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IFavoriteRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\IFavoriteRepository.cs",
+              "RelativeToolTip": "Repositories\\IFavoriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:18.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICategoryRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:14.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IBookRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\IBookRepository.cs",
+              "RelativeToolTip": "Repositories\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:11.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IBookFeedbackRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\IBookFeedbackRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IBookFeedbackRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\IBookFeedbackRepository.cs",
+              "RelativeToolTip": "Repositories\\IBookFeedbackRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:08.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IAuthorRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\IAuthorRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IAuthorRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\IAuthorRepository.cs",
+              "RelativeToolTip": "Repositories\\IAuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:11:03.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FavoriteRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\FavoriteRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\FavoriteRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\FavoriteRepository.cs",
+              "RelativeToolTip": "Repositories\\FavoriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:59.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CategoryRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:54.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\BookRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:45.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "BookFeedbackRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\BookFeedbackRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\BookFeedbackRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\BookFeedbackRepository.cs",
+              "RelativeToolTip": "Repositories\\BookFeedbackRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:37.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AuthorRepository.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Repositories\\AuthorRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AuthorRepository.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Repositories\\AuthorRepository.cs",
+              "RelativeToolTip": "Repositories\\AuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:22.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "BookFeedbackDto.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\DTOs\\BookFeedbackDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\BookFeedbackDto.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\DTOs\\BookFeedbackDto.cs",
+              "RelativeToolTip": "DTOs\\BookFeedbackDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:08.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Useraccount.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Models\\Useraccount.cs",
+              "RelativeDocumentMoniker": "Models\\Useraccount.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Models\\Useraccount.cs",
+              "RelativeToolTip": "Models\\Useraccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:02.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Models\\Publisher.cs",
+              "RelativeDocumentMoniker": "Models\\Publisher.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Models\\Publisher.cs",
+              "RelativeToolTip": "Models\\Publisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:01.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:10:01.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Bookfeedback.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Models\\Bookfeedback.cs",
+              "RelativeDocumentMoniker": "Models\\Bookfeedback.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Models\\Bookfeedback.cs",
+              "RelativeToolTip": "Models\\Bookfeedback.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:09:55.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Author.cs",
+              "DocumentMoniker": "D:\\MyApp2\\MyApp\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Models\\Author.cs",
+              "ToolTip": "D:\\MyApp2\\MyApp\\Models\\Author.cs",
+              "RelativeToolTip": "Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:09:14.03Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
